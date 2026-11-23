@@ -1,46 +1,54 @@
 {
-    "generated_at": "2026-11-16T06:00:19+00:00",
+    "generated_at": "2026-11-23T06:00:30+00:00",
     "domains": {
         "entertainment.fin.co.id": [
             {
                 "query": "urutan film dilan",
-                "impressions": 1029
-            },
-            {
-                "query": "ai jing a20 lite",
-                "impressions": 497
+                "impressions": 956
             },
             {
                 "query": "urutan nonton dilan",
-                "impressions": 424
+                "impressions": 377
             },
             {
                 "query": "film dilan",
                 "impressions": 301
             },
             {
-                "query": "ada berapa film dilan",
-                "impressions": 72
-            },
-            {
                 "query": "sinopsis the remarried empress",
                 "impressions": 70
+            },
+            {
+                "query": "ada berapa film dilan",
+                "impressions": 60
+            }
+        ],
+        "gadget.fin.co.id": [
+            {
+                "query": "bagaimana cara kerja fitur baru whatsapp untuk menyembunyikan nomor hp dengan username",
+                "impressions": 131
             }
         ],
         "tangerangraya.fin.co.id": [
             {
                 "query": "tangerang raya",
-                "impressions": 188
+                "impressions": 155
             }
         ],
         "tekno.fin.co.id": [
             {
                 "query": "nekopoi",
-                "impressions": 40494
+                "impressions": 40606
             },
             {
                 "query": "apk nekopoi",
-                "impressions": 209
+                "impressions": 360
+            }
+        ],
+        "jatim.fin.co.id": [
+            {
+                "query": "terkini berita viral jawa timur hari ini",
+                "impressions": 51
             }
         ]
     }
