@@ -1,36 +1,38 @@
 {
-    "generated_at": "2026-11-30T06:00:43+00:00",
+    "generated_at": "2026-12-07T06:00:22+00:00",
     "domains": {
+        "sport.fin.co.id": [
+            {
+                "query": "basketball",
+                "impressions": 84
+            }
+        ],
         "entertainment.fin.co.id": [
             {
                 "query": "urutan film dilan",
-                "impressions": 799
-            },
+                "impressions": 766
+            }
+        ],
+        "gadget.fin.co.id": [
             {
-                "query": "film dilan",
-                "impressions": 173
-            },
-            {
-                "query": "sinopsis the remarried empress",
-                "impressions": 70
+                "query": "bagaimana cara kerja fitur baru whatsapp untuk menyembunyikan nomor hp dengan username",
+                "impressions": 131
             }
         ],
         "tangerangraya.fin.co.id": [
             {
                 "query": "tangerang raya",
-                "impressions": 120
+                "impressions": 104
             }
         ],
         "tekno.fin.co.id": [
             {
                 "query": "nekopoi",
-                "impressions": 40613
-            }
-        ],
-        "jatim.fin.co.id": [
+                "impressions": 40426
+            },
             {
-                "query": "terkini berita viral jawa timur hari ini",
-                "impressions": 57
+                "query": "apk nekopoi",
+                "impressions": 272
             }
         ]
     }
