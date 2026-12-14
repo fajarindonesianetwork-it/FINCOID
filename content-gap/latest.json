@@ -1,38 +1,26 @@
 {
-    "generated_at": "2026-12-07T06:00:22+00:00",
+    "generated_at": "2026-12-14T06:00:45+00:00",
     "domains": {
         "sport.fin.co.id": [
             {
                 "query": "basketball",
-                "impressions": 84
-            }
-        ],
-        "entertainment.fin.co.id": [
-            {
-                "query": "urutan film dilan",
-                "impressions": 766
-            }
-        ],
-        "gadget.fin.co.id": [
-            {
-                "query": "bagaimana cara kerja fitur baru whatsapp untuk menyembunyikan nomor hp dengan username",
-                "impressions": 131
+                "impressions": 116
             }
         ],
         "tangerangraya.fin.co.id": [
             {
                 "query": "tangerang raya",
-                "impressions": 104
+                "impressions": 91
             }
         ],
         "tekno.fin.co.id": [
             {
-                "query": "nekopoi",
-                "impressions": 40426
+                "query": "apk nekopoi",
+                "impressions": 520
             },
             {
-                "query": "apk nekopoi",
-                "impressions": 272
+                "query": "apa itu nekopoi",
+                "impressions": 81
             }
         ]
     }
